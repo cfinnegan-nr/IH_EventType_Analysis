@@ -1,0 +1,15 @@
+# Virtual environments
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated reports
+IH_EventTypes_Report.xlsx
+IH_EventTypes_Report.html
+
+# OS files
+.DS_Store
+Thumbs.db
